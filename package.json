@@ -1,0 +1,19 @@
+{
+  "name": "id-barcode-generator-web",
+  "version": "1.1.0",
+  "description": "Generates an PDF417 ID barcode via a web interface for testing purposes",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "bip32": "^5.0.1",
+    "bip39": "^3.0.4",
+    "bitcoinjs-lib": "^7.0.1",
+    "bwip-js": "^4.3.2",
+    "express": "^4.19.2",
+    "tiny-secp256k1": "^1.1.4"
+  }
+}

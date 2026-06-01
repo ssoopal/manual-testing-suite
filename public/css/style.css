@@ -1,0 +1,9 @@
+/*
+ This file contains small, custom CSS rules 
+ that aren't easily handled by Tailwind utilities.
+*/
+
+/* Apply dark mode to the date picker's calendar flyout */
+input[type="date"] {
+    color-scheme: dark;
+}
